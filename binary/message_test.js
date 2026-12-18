@@ -38,7 +38,7 @@ goog.require('proto.jspb.test.Deeply.Nested.Message');
 // CommonJS-LoadFromFile: ../protos/test2_pb proto.jspb.test
 goog.require('proto.jspb.test.ForeignNestedFieldMessage');
 
-describe('Message test suite', () => {
+describe('Binary message test suite', () => {
   // Verify that we can successfully use a field referring to a nested message
   // from a different .proto file.
   it('testForeignNestedMessage', () => {
