@@ -1593,8 +1593,7 @@ void EmbedCodeAnnotations(const GeneratedCodeInfo& annotations,
   // Serialize annotations proto into base64 string.
   std::string meta_content;
   annotations.SerializeToString(&meta_content);
-  std::string meta_64;
-  absl::Base64Escape(meta_content, &meta_64);
+  std::string meta_64 = absl::Base64Escape(meta_content);
 
   // Print base64 encoded annotations at the end of output file in
   // a comment.
